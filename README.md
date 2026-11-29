@@ -11,6 +11,10 @@ Six AFV8-based AI ground vehicles for Nuclear Option, delivered as one Blueprint
 | AFV8 GMC | Native Type 12 130 mm gun carrier |
 | AFV8 MLRS(LR) | 24 full-size native artillery rockets in 24 cells |
 
+## AI assistance disclosure
+
+This mod was developed with substantial assistance from generative AI tools, including code, model and texture adaptation, integration, and test tooling. The project combines AI-assisted work with reused native game assets. AI assistance does not imply official endorsement by the game developers.
+
 ## Download and installation
 
 Download **AFV8-0.1.3-NOMM.zip** from [Releases](https://github.com/jptecr2314/AFV8/releases/tag/v0.1.3).
