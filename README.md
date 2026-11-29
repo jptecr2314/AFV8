@@ -1,34 +1,41 @@
-# AFV8
+# AFV8s Variants
 
-Five AFV8-based AI ground vehicles for Nuclear Option:
+Six AFV8-based AI ground vehicles for Nuclear Option, delivered as one Blueprinter content entry.
 
 | Vehicle | Role |
 |---|---|
 | AFV8 MLRADS | Long-range NL-98 air defense with IRM-S1 self-defense |
 | AFV8 SPG 127 | Native-aimed 127 mm artillery with stop-to-fire behavior |
 | AFV8 GLCM-225 | Cruise missile carrier with low-altitude flight and terminal climb/dive |
-| AFV8 MRLS | 120 rockets in 60 cells, preserving the sequential launch cycle |
-| AFV8 GMC | Type 12 native 130 mm gun carrier |
+| AFV8 MRLS | 120 IGR-18 rockets in 60 cells, two sequential rounds |
+| AFV8 GMC | Native Type 12 130 mm gun carrier |
+| AFV8 MLRS(LR) | 24 full-size native artillery rockets in 24 cells |
 
 ## Download and installation
 
-Download **AFV8-0.1.2-NOMM.zip** from [Releases](https://github.com/jptecr2314/AFV8/releases/tag/v0.1.2).
+Download **AFV8-0.1.3-NOMM.zip** from [Releases](https://github.com/jptecr2314/AFV8/releases/tag/v0.1.3).
 
 Requires Nuclear Option **0.34.6**, BepInEx and Blueprinter **2.1.2**. Dependencies are not bundled.
 
 1. Close the game.
-2. Disable standalone versions of these vehicles to avoid duplicate plugins/content.
-3. Import the ZIP into NOMM and enable AFV8, or merge its `BepInEx` folder into the game directory.
-4. For a manual update, replace the previous `BepInEx/plugins/AFV8` folder instead of keeping old copies alongside it.
+2. Disable standalone copies of the included variants to avoid duplicate plugins/content.
+3. **Upgrading from 0.1.2:** replace the previous `BepInEx/plugins/AFV8` folder with the new one. Do not merge over the old folder: its separate content bundles must not remain active alongside the unified bundle. Preserve any backups outside the active plugins directory.
+4. Import the ZIP into NOMM and enable the package, or place its `BepInEx/plugins/AFV8` folder into a clean destination manually.
 
-Place the vehicles in the mission editor as AI ground units. Base-selector availability depends on the mission, faction and compatible facilities.
+Place these vehicles in the mission editor as AI ground units. Base-selector availability depends on the mission, faction and compatible facilities. AGMC is not included in this package.
 
-## Version 0.1.2
+## Version 0.1.3
 
-Includes the five-vehicle package and the GMC fire-safety optimization. Live turret bindings replace repeated hierarchy/reflection lookups, with cleanup on disable/destruction and rebinding on reactivation. Native obstacle checks, gun ballistics, ammunition, damage and artwork are preserved.
+- Adds AFV8 MLRS(LR), with 24 native-size artillery rockets and native ballistic elevation for range.
+- Unifies the six variants under the **AFV8s Variants** Blueprinter loading entry.
+- Closes the turret-base gaps on MLRADS, GLCM, MRLS and the LR adaptation while retaining rotation clearance.
+- MRLS and MLRS(LR) use native braking and fire only after settling. A move command during hatch opening cancels the pending shot without consuming ammunition; physical movement is rechecked before projectile creation.
+- Preserves the MRLS 120-rocket sequence, LR 24-cell capacity, self-defense and GLCM low-altitude/terminal behavior.
 
-The primary-game single-player test used 12 GMCs, 12 native MBTs and 12 APC targets. All GMCs fired autonomously. The measured GMC safety callback fell from 0.033–0.037 to 0.014 ms/frame across the 12 vehicles in the ready phase. This is callback cost, not total vehicle cost or a promised FPS gain. External-obstacle, damaged-turret and binding-lifecycle checks passed.
+## Validation and limits
 
-An earlier zero-shot test did not reproduce when its original test binary and old GMC runtime were repeated. Its historical cause remains unproven. Remote multiplayer and every mission/map combination have not been certified.
+The released runtime DLLs and content bundle are byte-identical to the installed local 0.1.21 build. Only the public package metadata and this README differ.
 
-This repository distributes the release package. `components.json` records the included runtime/content versions and checksums; `meta.json` provides NOMM package metadata.
+Primary-game single-player checks included a complete 24-cell LR salvo with clean physical exits, rearm and damage, plus sampled impacts at 12, 20 and 35 km. Stationary-launch checks recorded seven MRLS and four LR launches after braking, opening cancellation without ammo loss, and subsequent movement. Targets were protected and cues supplied to sustain the controlled tests; ambient firing was suppressed only by the private observer, which is not distributed. These samples do not certify every range, terrain, mission or multiplayer configuration, and are not an FPS benchmark.
+
+The five-vehicle 0.1.2 release remains available in release history. This repository distributes package metadata; `components.json` records component versions and checksums and `meta.json` provides NOMM metadata.

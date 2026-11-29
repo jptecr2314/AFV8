@@ -1,32 +1,10 @@
 {
-  "package": "AFV8",
-  "version": "0.1.2",
+  "package": "AFV8s Variants",
+  "id": "br.japensou.nuclearoption.afv8",
+  "version": "0.1.3",
+  "localTestedVersion": "0.1.21",
   "gameVersion": "0.34.6",
   "components": [
-    {
-      "component": "GLCM",
-      "version": "0.3.2",
-      "file": "AFV8 GLCM-75 Content_0.3.2.nobp",
-      "sha256": "03a0d668113a4fcedd08b82a091b468b019cd6175b9524e09d65ae2bc371a02e"
-    },
-    {
-      "component": "MRLS",
-      "version": "0.1.1",
-      "file": "AFV8 MRLS Content_0.1.1.nobp",
-      "sha256": "56251dbf112bd87c950b335d9980fb2553d2c63fb0a3f2000fdc19df2ed923d5"
-    },
-    {
-      "component": "MLRADS",
-      "version": "0.2.3",
-      "file": "AFV8 NL98 Content_0.2.3.nobp",
-      "sha256": "d32d899e62b4dcee325bd5fe51c58ee3a2a414d3f36ef72e649bfe0df60dee7a"
-    },
-    {
-      "component": "SPG",
-      "version": "0.2.0",
-      "file": "AFV8 SPG 127 Content_0.2.0.nobp",
-      "sha256": "b6abb1674ce9e23e8975dcb6699b36e3fc18b4c2818ba4c4290e072d8c0805dd"
-    },
     {
       "component": "GLCM",
       "version": "0.3.6",
@@ -35,9 +13,9 @@
     },
     {
       "component": "MRLS",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "file": "Afv8Mrls.dll",
-      "sha256": "1e7b947b5ed3042e12ff178fd4e28dfc4459dda43d99337f33eddc7864525cd9"
+      "sha256": "1604cebf7e5b5fbee0834d543a9bc63ab7f7503a8b212d93ef11f4cae86c15e9"
     },
     {
       "component": "MLRADS",
@@ -64,10 +42,17 @@
       "sha256": "bf591aed10c2363644f60529c14e4331d06e73752ce0cee2e4a7c9e090fd09e3"
     },
     {
-      "component": "GMC",
-      "version": "0.1.0",
-      "file": "AFV8 GMC Content_0.1.0.nobp",
-      "sha256": "d2a10e5b389d80b8636ecb16b7ef4ba6729f1ed540add63e5835ed5667819a9a"
+      "component": "AFV8 content",
+      "version": "0.1.19",
+      "file": "AFV8 Content_0.1.19.nobp",
+      "sha256": "b7f43cc92bf1316e725666f4bda1b950cf7ce7d7d31035543d5ff00c58fdd131",
+      "displayName": "AFV8s Variants"
+    },
+    {
+      "component": "MLRS(LR)",
+      "version": "0.1.1",
+      "file": "Afv8MrlsLr.dll",
+      "sha256": "a5dc64b227ac52a6c1e074fd9cb0f67941268ec7cb7c1587811fb4b82964c20b"
     }
   ]
 }
