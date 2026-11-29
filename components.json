@@ -1,0 +1,73 @@
+{
+  "package": "AFV8",
+  "version": "0.1.2",
+  "gameVersion": "0.34.6",
+  "components": [
+    {
+      "component": "GLCM",
+      "version": "0.3.2",
+      "file": "AFV8 GLCM-75 Content_0.3.2.nobp",
+      "sha256": "03a0d668113a4fcedd08b82a091b468b019cd6175b9524e09d65ae2bc371a02e"
+    },
+    {
+      "component": "MRLS",
+      "version": "0.1.1",
+      "file": "AFV8 MRLS Content_0.1.1.nobp",
+      "sha256": "56251dbf112bd87c950b335d9980fb2553d2c63fb0a3f2000fdc19df2ed923d5"
+    },
+    {
+      "component": "MLRADS",
+      "version": "0.2.3",
+      "file": "AFV8 NL98 Content_0.2.3.nobp",
+      "sha256": "d32d899e62b4dcee325bd5fe51c58ee3a2a414d3f36ef72e649bfe0df60dee7a"
+    },
+    {
+      "component": "SPG",
+      "version": "0.2.0",
+      "file": "AFV8 SPG 127 Content_0.2.0.nobp",
+      "sha256": "b6abb1674ce9e23e8975dcb6699b36e3fc18b4c2818ba4c4290e072d8c0805dd"
+    },
+    {
+      "component": "GLCM",
+      "version": "0.3.6",
+      "file": "Afv8Glcm75.dll",
+      "sha256": "9b7ad9182b2d69c43466d2c32a90069b8a85931b1215c1745967822493ca0305"
+    },
+    {
+      "component": "MRLS",
+      "version": "0.1.3",
+      "file": "Afv8Mrls.dll",
+      "sha256": "1e7b947b5ed3042e12ff178fd4e28dfc4459dda43d99337f33eddc7864525cd9"
+    },
+    {
+      "component": "MLRADS",
+      "version": "0.2.5",
+      "file": "Afv8Nl98.dll",
+      "sha256": "38541f6716aac747861038a012792aabe991047d29decdd37d4be893562ec392"
+    },
+    {
+      "component": "AFV8 integration",
+      "version": "0.1.0",
+      "file": "Afv8Pack.dll",
+      "sha256": "12edfcfdc2940f12a29dff7deb1b2e70933d5ed591766b96464811d1d866fcf1"
+    },
+    {
+      "component": "SPG",
+      "version": "0.4.0",
+      "file": "Afv8Spg127.dll",
+      "sha256": "622900954a0f240f310e95f0a3cfdc3d6e2eda2e2843aac031c7a9ef09976834"
+    },
+    {
+      "component": "GMC",
+      "version": "0.1.1",
+      "file": "Afv8Gmc.dll",
+      "sha256": "bf591aed10c2363644f60529c14e4331d06e73752ce0cee2e4a7c9e090fd09e3"
+    },
+    {
+      "component": "GMC",
+      "version": "0.1.0",
+      "file": "AFV8 GMC Content_0.1.0.nobp",
+      "sha256": "d2a10e5b389d80b8636ecb16b7ef4ba6729f1ed540add63e5835ed5667819a9a"
+    }
+  ]
+}
