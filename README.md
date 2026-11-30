@@ -1,45 +1,41 @@
 # AFV8s Variants
 
-Six AFV8-based AI ground vehicles for Nuclear Option, delivered as one Blueprinter content entry.
+Seven AFV8-based AI ground vehicles for Nuclear Option in one Blueprinter loading entry.
 
 | Vehicle | Role |
 |---|---|
-| AFV8 MLRADS | Long-range NL-98 air defense with IRM-S1 self-defense |
-| AFV8 SPG 127 | Native-aimed 127 mm artillery with stop-to-fire behavior |
-| AFV8 GLCM-225 | Cruise missile carrier with low-altitude flight and terminal climb/dive |
-| AFV8 MRLS | 120 IGR-18 rockets in 60 cells, two sequential rounds |
-| AFV8 GMC | Native Type 12 130 mm gun carrier |
-| AFV8 MLRS(LR) | 24 full-size native artillery rockets in 24 cells |
+| AFV8 MLRADS | NL-98 air defense with IRM-S1 self-defense |
+| AFV8 SPG 127 | 127 mm gun, native ballistics and stop-to-fire |
+| AFV8 GLCM-225 | Cruise missiles with low flight and terminal climb/dive |
+| AFV8 MLRS | 120 rockets, sequential launch |
+| AFV8 MLRS(LR) | 24 artillery rockets |
+| AFV8 GMC 130 | Native Type 12 130 mm gun |
+| AFV8-30 Terminator | Twin 30 mm guns and four AT-145 missiles |
 
-## AI assistance disclosure
+## AI assistance and native assets
 
-This mod was developed with substantial assistance from generative AI tools, including code, model and texture adaptation, integration, and test tooling. The project combines AI-assisted work with reused native game assets. AI assistance does not imply official endorsement by the game developers.
+This mod was developed with substantial AI assistance in code, modeling, textures, integration and testing. It reuses/adapts native Nuclear Option resources. It is a community mod, not an official game release.
 
-## Download and installation
+## Installation
 
-Download **AFV8-0.1.3-NOMM.zip** from [Releases](https://github.com/jptecr2314/AFV8/releases/tag/v0.1.3).
+Download AFV8-0.1.4-NOMM.zip from the release. Requires Nuclear Option 0.34.6, BepInEx and Blueprinter 2.1.2, supplied separately.
 
-Requires Nuclear Option **0.34.6**, BepInEx and Blueprinter **2.1.2**. Dependencies are not bundled.
+Close the game. Replace the previous BepInEx/plugins/AFV8 folder before importing with NOMM; do not overlay old bundles. Keep backups outside active plugins. Disable standalone copies of included variants, including Dual30/Terminator. Place vehicles as AI ground units in the mission editor. Base selection depends on mission/faction/facilities. AGMC is not included.
 
-1. Close the game.
-2. Disable standalone copies of the included variants to avoid duplicate plugins/content.
-3. **Upgrading from 0.1.2:** replace the previous `BepInEx/plugins/AFV8` folder with the new one. Do not merge over the old folder: its separate content bundles must not remain active alongside the unified bundle. Preserve any backups outside the active plugins directory.
-4. Import the ZIP into NOMM and enable the package, or place its `BepInEx/plugins/AFV8` folder into a clean destination manually.
+## Version 0.1.4
 
-Place these vehicles in the mission editor as AI ground units. Base-selector availability depends on the mission, faction and compatible facilities. AGMC is not included in this package.
+- Adds AFV8-30 Terminator as a seventh separate variant, preserving GMC 130.
+- Preserves a single AFV8s Variants content entry.
+- GLCM: native spacing, maritime height reference 8 m, land reference 20 m; terminal pop-up retained. These are control references, not guaranteed exact clearance.
+- MLRS/LR reject ships and aircraft and require clear conservative line of sight plus a clear initial tube exit. Stationary firing and 120/24-round sequences retained.
+- Corrects LR rear camouflage UV/tangents without extra triangles.
+- Updates SPG muzzle-origin aiming and native ballistic feedback without changing ammunition damage or speed.
+- Uses bounded native obstacle updates for moving owned vehicles; avoids a Mono crash caused by detouring job-related routines.
 
-## Version 0.1.3
+## Validation and limitations
 
-- Adds AFV8 MLRS(LR), with 24 native-size artillery rockets and native ballistic elevation for range.
-- Unifies the six variants under the **AFV8s Variants** Blueprinter loading entry.
-- Closes the turret-base gaps on MLRADS, GLCM, MRLS and the LR adaptation while retaining rotation clearance.
-- MRLS and MLRS(LR) use native braking and fire only after settling. A move command during hatch opening cancels the pending shot without consuming ammunition; physical movement is rechecked before projectile creation.
-- Preserves the MRLS 120-rocket sequence, LR 24-cell capacity, self-defense and GLCM low-altitude/terminal behavior.
+Runtime DLLs and content are byte-identical to the tested local 0.1.23 candidate. Only public metadata and this README differ. Seven unique definitions registered together. Private native single-player testing with full GMC/SPG enabled covered Terminator AI movement, 18 turret poses, native gun emission calls, four AT-145 launches, recoil, turret damage/fire inhibition and hull destruction/wreck. Private observers are not included.
 
-## Validation and limits
+SPG primary-game tests: stationary targets at 600/1200 m had 8/8 damage contacts. At 2400 m, four targets were neutralized with attributed damage, but 18 shots produced only seven selected-target contacts and six damage-bearing shots: residual misses remain. Moving-target accuracy is not validated. An earlier frozen run was rejected; the repeat completed. This is not a universal precision, FPS, terrain, hangar, KAR or multiplayer certification.
 
-The released runtime DLLs and content bundle are byte-identical to the installed local 0.1.21 build. Only the public package metadata and this README differ.
-
-Primary-game single-player checks included a complete 24-cell LR salvo with clean physical exits, rearm and damage, plus sampled impacts at 12, 20 and 35 km. Stationary-launch checks recorded seven MRLS and four LR launches after braking, opening cancellation without ammo loss, and subsequent movement. Targets were protected and cues supplied to sustain the controlled tests; ambient firing was suppressed only by the private observer, which is not distributed. These samples do not certify every range, terrain, mission or multiplayer configuration, and are not an FPS benchmark.
-
-The five-vehicle 0.1.2 release remains available in release history. This repository distributes package metadata; `components.json` records component versions and checksums and `meta.json` provides NOMM metadata.
+Prior releases remain available. components.json lists versions and hashes.
